@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>React Day-1</title>
+  </head>
+  <body>
+    <!--This will shown in the web page-->
+    <h1>Hey JavaScript</h1>
+    <div id="root">
+      <!--But anything we write inside this root div will be replaced by react-->
+      <h1>Hello from React inside Root</h1>
+    </div>
+    <!--This will shown in the web page-->
+    <h1>Hey React</h1>
+
+    <!-- This CDN Link includes React in our Project -->
+    <script
+      crossorigin
+      src="https://unpkg.com/react@18/umd/react.development.js"
+    ></script>
+
+    <!-- This CDN Link includes React-DOM in our Project -->
+    <script
+      crossorigin
+      src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"
+    ></script>
+  </body>
+
+  <!--Now we are connecting our seperate JS file-->
+  <script src="./App.js"></script>
+
+  <!-- Creating Elelment with React -->
+  <!-- <script>
+    const heading = React.createElement("h1", {}, "Hello World from React");
+
+    const root = ReactDOM.createRoot(document.getElementById("root"));
+
+    root.render(heading);
+  </script> -->
+
+  <!-- This is how we create an Element in normal JavaScript -->
+  <!-- <script>
+    const heading = document.createElement("h1");
+    heading.innerHTML = "Hello World from JavaScript";
+
+    const root = document.getElementById("root");
+
+    root.appendChild(heading);
+  </script> -->
+
+  <!-- Now lets check the same above Element by using React so what we have to do
+  first we have to include React and React-DOM in our project through
+  CDN[Content Delievery Network] -->
+</html>
